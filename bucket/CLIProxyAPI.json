@@ -1,12 +1,12 @@
 {
-    "version": "8.1.12",
+    "version": "8.1.14",
     "description": "A CLI tool for proxy API management.",
     "homepage": "https://github.com/router-for-me/CLIProxyAPI",
     "license": "Unknown",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.12/CLIProxyAPI_8.1.12_windows_amd64.zip",
-            "hash": "4b30e4d9f0d91b8d2b49246b6901219f15c65a912c046ddd889cc64545663234"
+            "url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.14/CLIProxyAPI_8.1.14_windows_amd64.zip",
+            "hash": "21b311e27087cb39ec7402727695008ea71e54b4f666c3ff73b9695ae7071461"
         }
     },
     "pre_install": [
